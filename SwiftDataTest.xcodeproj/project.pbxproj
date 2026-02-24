@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		07A4574B2F4DA103008B4BD4 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 07A4574A2F4DA103008B4BD4 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		07A456DC2F4D8E50008B4BD4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		07A456CE2F4D8E4E008B4BD4 /* SwiftDataTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftDataTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		07A456DB2F4D8E50008B4BD4 /* SwiftDataTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftDataTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		07A456E52F4D8E50008B4BD4 /* SwiftDataTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftDataTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		07A4574A2F4DA103008B4BD4 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +80,7 @@
 		07A456C52F4D8E4E008B4BD4 = {
 			isa = PBXGroup;
 			children = (
+				07A4574A2F4DA103008B4BD4 /* README.md */,
 				07A456D02F4D8E4E008B4BD4 /* SwiftDataTest */,
 				07A456DE2F4D8E50008B4BD4 /* SwiftDataTestTests */,
 				07A456E82F4D8E50008B4BD4 /* SwiftDataTestUITests */,
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				07A4574B2F4DA103008B4BD4 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
